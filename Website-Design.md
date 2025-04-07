@@ -1,4 +1,4 @@
-##THEME:
+## THEME:
 - https://wordpress.org/themes/gamers-hub/
 
 ## POPULARITY:
