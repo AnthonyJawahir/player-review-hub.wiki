@@ -10,22 +10,50 @@
 * Answer - Fields include title, description/content, related_question(relationship). The Digital Content Type Category is QnA.
 
 ## PAGE TEMPLATES:
-Home Page
+Footer:
+* footer-widgets.php
+* site-info.php
 
-All Games Page
+Header:
+* site-branding.php
 
-Individual Game Page
+Home:
+* blog.php
+* home-content.php
+* front-page.php
 
-All Guides Page
+Navigation:
+* nav.php
 
-Individual Guide Page
-
-All Reviews Page
-
-Individual Review Page
-
-Q&A Forum Page
-
-Individual Question Page
-
-Individual Answer Page
+Post:
+(content files used for controlling the way the main content of the post is displayed)
+* content.php
+* content-audio.php
+* content-gallery.php
+* content-grid.php
+* content-guide.php
+* content-image.php
+* content-none.php
+* content-question.php
+* content-review.php
+* content-video.php
+(related files used to display the posts that are related to other posts through custom relationships)
+* related-answer.php
+* related-game.php
+* related-guide.php
+* related-post.php
+* related-question.php
+* related-review.php
+(single files used to display the content of an individual post when the post is clicked on)
+* single-answer.php
+* single-game.php
+* single-guide.php
+* single-post.php
+* single-question.php
+* single-review.php
+(archive files used to control how all posts of a single type are displayed on one page)
+* archive.php
+* archive-game.php
+* archive-guide.php
+* archive-question.php
+* archive-review.php 
