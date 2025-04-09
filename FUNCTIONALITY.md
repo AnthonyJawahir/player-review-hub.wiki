@@ -51,9 +51,9 @@ Tells WordPress to fetch posts from a custom post type named game (rather than r
 
 
 ## USER ROLES & PERMISSIONS:
-* Administrator - All permissions
-* Game Developer - Publish, Edit and Delete games, questions, answers and guides
-* Regular User - Publish, Edit and Delete reviews, questions, answers and guides
+* Administrator - All permissions Username: orlando Password: gamerev
+* Game Developer - Publish, Edit and Delete games, questions, answers and guides Username: gamedev Password: gdevpass
+* Regular User - Publish, Edit and Delete reviews, questions, answers and guides Username: regularuser Password: reguserpass
 
 ## SEARCH FEATURE (Magnifying Glass)
 - When the user clicks on the magnifying glass, they can search for all posts (of different types) that have the searched term. 
