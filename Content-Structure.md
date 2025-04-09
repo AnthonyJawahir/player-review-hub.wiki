@@ -7,17 +7,21 @@
 * Question - Fields include title, description/content, related_game(relationship). The Digital Content Type Category is QnA.
 * Answer - Fields include title, description/content, related_question(relationship). The Digital Content Type Category is QnA.
 ## PAGE TEMPLATES:
+
 Footer:
 * footer-widgets.php
 * site-info.php
+
 Header:
 * site-branding.php
 Home:
 * blog.php
 * home-content.php
 * front-page.php
+
 Navigation:
 * nav.php
+
 Post:
 * content.php (content files used for controlling the way the main content of the post is displayed)
 * content-audio.php
