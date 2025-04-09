@@ -1,4 +1,4 @@
 ## Team Members - Roles & Responsibilities:
 * **David St. Bernard** - Custom Post Type Creation, Curation & Customized Presentation of Posts, Custom Complex Queries, Form Plugin, Review Creation Form, Question Creation Form, Archive & Single Post Templates, Documentation
 * **Orlando Sahadeo** - Theme Selection, Custom Post Type Creation (with custom fields & relationships), User Roles (with permissions) and Account Creation, Dynamic Breadcrumbs, Content Pagination, Game Recommendation Plugin, Custom & Complex Queries, Navigation Bar Menu, Guide Creation Form, Answer Creation Form, Documentation
-* **Anthony Jawahir** - Theme Selection, Dynamic Menus, Dynamic Breadcrumbs, Site Deployment, Form Stylization, Form Plugin, Documentation
+* **Anthony Jawahir** - Theme Selection, Dynamic Menus, Dynamic Breadcrumbs, Site Deployment, Form Stylization, Game Search Plugin, Documentation
