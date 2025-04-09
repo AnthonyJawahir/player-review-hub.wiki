@@ -10,5 +10,5 @@
 * Orlando Sahadeo
 * Anthony Jawahir
 
-## PDF SUMMARY:
-[Games Review.pdf](https://github.com/user-attachments/files/19625591/Games.Review.pdf)
+## Site Link:
+[Game Review Hub](http://gamesreview.rf.gd/)
